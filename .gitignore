@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+tests/output_*/
+tests/test_fasta/
+tests/test_phold.tsv
+.ruff_cache/

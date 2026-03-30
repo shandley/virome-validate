@@ -1,0 +1,152 @@
+{
+    "PAPS_reductase": {
+        "name": "PAPS reductase",
+        "search_terms": ["phosphoadenosine phosphosulfate reductase"],
+        "reference_uniprot": "P17854",
+        "reference_organism": "Escherichia coli",
+        "reference_protein": "CysH",
+        "category": "AMG",
+        "active_site_residues": [
+            {"position": 239, "wildtype": "C", "function": "catalytic cysteine, thioester intermediate", "essential": true},
+            {"position": 238, "wildtype": "E", "function": "catalytic glutamate", "essential": false},
+            {"position": 236, "wildtype": "K", "function": "transition state stabilization", "essential": false},
+            {"position": 209, "wildtype": "Y", "function": "substrate positioning", "essential": false},
+            {"position": 164, "wildtype": "R", "function": "PAPS binding", "essential": false},
+            {"position": 189, "wildtype": "T", "function": "PAPS binding", "essential": false}
+        ]
+    },
+    "thymidylate_synthase": {
+        "name": "Thymidylate synthase",
+        "search_terms": ["thymidylate synthase"],
+        "reference_uniprot": "P0A884",
+        "reference_organism": "Escherichia coli",
+        "reference_protein": "ThyA",
+        "category": "AMG",
+        "active_site_residues": [
+            {"position": 146, "wildtype": "C", "function": "nucleophilic catalyst, covalent bond with dUMP", "essential": true},
+            {"position": 166, "wildtype": "R", "function": "substrate binding", "essential": false},
+            {"position": 169, "wildtype": "D", "function": "substrate binding", "essential": false},
+            {"position": 207, "wildtype": "H", "function": "folate cofactor binding", "essential": false},
+            {"position": 21, "wildtype": "R", "function": "phosphate binding", "essential": false}
+        ]
+    },
+    "ribonucleotide_reductase": {
+        "name": "Ribonucleotide reductase",
+        "search_terms": ["ribonucleotide reductase", "ribonucleoside-diphosphate reductase"],
+        "reference_uniprot": "P00452",
+        "reference_organism": "Escherichia coli",
+        "reference_protein": "NrdA",
+        "category": "AMG",
+        "active_site_residues": [
+            {"position": 439, "wildtype": "C", "function": "thiyl radical, essential for catalysis", "essential": true},
+            {"position": 225, "wildtype": "C", "function": "electron transfer, disulfide redox pair", "essential": true},
+            {"position": 462, "wildtype": "C", "function": "electron transfer, disulfide redox pair", "essential": true},
+            {"position": 441, "wildtype": "E", "function": "proton-coupled electron transfer", "essential": false}
+        ]
+    },
+    "dUTPase": {
+        "name": "dUTPase",
+        "search_terms": ["dUTPase", "deoxyuridine 5'-triphosphate nucleotidohydrolase"],
+        "reference_uniprot": "P06968",
+        "reference_organism": "Escherichia coli",
+        "reference_protein": "Dut",
+        "category": "AMG",
+        "active_site_residues": [
+            {"position": 90, "wildtype": "D", "function": "catalytic, metal coordination (motif III)", "essential": true},
+            {"position": 93, "wildtype": "Y", "function": "substrate stacking (motif III)", "essential": false},
+            {"position": 64, "wildtype": "R", "function": "phosphate binding (motif II)", "essential": true},
+            {"position": 65, "wildtype": "S", "function": "phosphate binding (motif II)", "essential": true},
+            {"position": 73, "wildtype": "G", "function": "conserved glycine (motif II)", "essential": false}
+        ]
+    },
+    "thioredoxin": {
+        "name": "Thioredoxin",
+        "search_terms": ["thioredoxin"],
+        "reference_uniprot": "P0AA25",
+        "reference_organism": "Escherichia coli",
+        "reference_protein": "TrxA",
+        "category": "AMG",
+        "active_site_residues": [
+            {"position": 32, "wildtype": "C", "function": "N-terminal active site Cys (CGPC motif)", "essential": true},
+            {"position": 33, "wildtype": "G", "function": "CGPC motif conserved Gly", "essential": true},
+            {"position": 34, "wildtype": "P", "function": "CGPC motif conserved Pro", "essential": true},
+            {"position": 35, "wildtype": "C", "function": "C-terminal active site Cys (CGPC motif)", "essential": true}
+        ]
+    },
+    "acyl_carrier_protein": {
+        "name": "Acyl carrier protein",
+        "search_terms": ["acyl carrier protein"],
+        "reference_uniprot": "P0A6A8",
+        "reference_organism": "Escherichia coli",
+        "reference_protein": "AcpP",
+        "category": "AMG",
+        "active_site_residues": [
+            {"position": 36, "wildtype": "S", "function": "phosphopantetheine attachment site (D-S motif)", "essential": true},
+            {"position": 35, "wildtype": "D", "function": "D-S motif aspartate", "essential": true}
+        ]
+    },
+    "MazF": {
+        "name": "MazF mRNA interferase",
+        "search_terms": ["MazF", "mazF"],
+        "reference_uniprot": "P0AE70",
+        "reference_organism": "Escherichia coli",
+        "reference_protein": "MazF",
+        "category": "TA_toxin",
+        "active_site_residues": [
+            {"position": 24, "wildtype": "E", "function": "general acid catalyst", "essential": true},
+            {"position": 86, "wildtype": "R", "function": "essential for cleavage", "essential": true},
+            {"position": 29, "wildtype": "R", "function": "RNA binding", "essential": false},
+            {"position": 52, "wildtype": "T", "function": "substrate recognition", "essential": false}
+        ]
+    },
+    "BLIP": {
+        "name": "Beta-lactamase inhibitor protein",
+        "search_terms": ["beta-lactamase inhibitor"],
+        "reference_uniprot": "P35830",
+        "reference_organism": "Streptomyces clavuligerus",
+        "reference_protein": "BLIP",
+        "category": "AMR",
+        "active_site_residues": [
+            {"position": 49, "wildtype": "D", "function": "beta-lactamase binding", "essential": true},
+            {"position": 50, "wildtype": "Y", "function": "beta-lactamase binding", "essential": true},
+            {"position": 73, "wildtype": "E", "function": "binding loop, contacts active site", "essential": true},
+            {"position": 74, "wildtype": "K", "function": "binding loop, contacts active site", "essential": true},
+            {"position": 112, "wildtype": "W", "function": "fold stabilization", "essential": false},
+            {"position": 160, "wildtype": "R", "function": "beta-lactamase binding", "essential": true}
+        ]
+    },
+    "Zot": {
+        "name": "Zonula occludens toxin",
+        "search_terms": ["zonula occludens", "Zot"],
+        "reference_uniprot": "P25072",
+        "reference_organism": "Vibrio cholerae",
+        "reference_protein": "Zot",
+        "category": "toxin",
+        "validation_method": "domain_analysis",
+        "notes": "Check for C-terminal tight junction disruption domain (AT-1002 motif FCIGRL) and protein length (>350 aa for full-length)"
+    },
+    "RNase_H": {
+        "name": "RNase H",
+        "search_terms": ["RNase H"],
+        "reference_uniprot": "P0A7Y4",
+        "reference_organism": "Escherichia coli",
+        "reference_protein": "RnhA",
+        "category": "nuclease",
+        "active_site_residues": [
+            {"position": 10, "wildtype": "D", "function": "DEDD catalytic tetrad, metal coordination", "essential": true},
+            {"position": 48, "wildtype": "E", "function": "DEDD catalytic tetrad, metal coordination", "essential": true},
+            {"position": 70, "wildtype": "D", "function": "DEDD catalytic tetrad, metal coordination", "essential": true},
+            {"position": 134, "wildtype": "D", "function": "DEDD catalytic tetrad, metal coordination", "essential": true}
+        ]
+    },
+    "Endonuclease_VII": {
+        "name": "Endonuclease VII",
+        "search_terms": ["endonuclease VII"],
+        "reference_uniprot": "P00641",
+        "reference_organism": "Enterobacteria phage T4",
+        "reference_protein": "Gene 49 (EndoVII)",
+        "category": "nuclease",
+        "validation_method": "motif_analysis",
+        "notes": "Check for zinc finger motif CxxC...CxxC required for DNA binding"
+    }
+}
